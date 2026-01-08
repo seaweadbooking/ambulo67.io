@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wearable Step Counting Watch</title>
+<style>
+  body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 20px;
+    background-color: #f8f9fa; /* page background visible after curtain opens */
+    color: #222;
+  }
+
+  h1 {
+    color: #0077cc;
+  }
+
+  h3 {
+    margin-top: 15px;
+  }
+
+  p {
+    line-height: 1.6;
+  }
+
+  .circle-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 10px 0;
+  }
+
+  .video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    background: #000;
+    margin-top: 20px;
+    border-radius: 8px;
+  }
+
+  .video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .thumbnail {
+    width: 50px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-right: 5px;
+  }
+
+  /* Curtain Styles */
+  #curtain-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    display: flex;
+    pointer-events: none; /* allows interaction after animation */
+  }
+
+  .curtain {
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to bottom, #b00000, #800000);
+    transform: translateX(0);
+    animation: splitCurtain 2s forwards;
+  }
+
+  .left {
+    transform-origin: left;
+  }
+
+  .right {
+    transform-origin: right;
+  }
+
+  @keyframes splitCurtain {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(var(--move, 0)); }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- Red Split Curtain -->
+<div id="curtain-wrapper">
+  <div class="curtain left" style="--move: -100%;"></div>
+  <div class="curtain right" style="--move: 100%;"></div>
+</div>
+
+<!-- Main Content -->
+<h1>Wearable Step Counting Watch</h1>
+
+<img
+  src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS_yZK81f02U4CjLGwQKekyKftNinQwjaDtLnvmRXwb6TgpgsZT_AZPQuMiEX27kJ8rSt3qBMmtRlRoDa51FOwXlPAMm3W-m_oKEiiID5z9CBxaAWBtrMII"
+  alt="Ambulo Watch"
+  class="circle-image"
+/>
+
+<h3><b>Watch Name:</b> Ambulo 7</h3>
+
+<p>
+  <b>Watch Functions:</b> A wearable step-counting device that tracks the
+  user’s step count. Programmed on Microbit using command blocks like
+  “On Shake” and designed like a wristwatch to count steps.
+</p>
+
+<p>
+  <b>Watch Purpose:</b> Helps users monitor their physical activity and
+  achieve their step goals.
+</p>
+
+<p>
+  <b>Features of Watch:</b> Includes a clock, step and calorie counting,
+  built-in compass, goal tracking, and motivational features.
+</p>
+
+<p>
+  <b>Watch Price:</b> ₹4500<br/>
+  <img 
+    src="blob:https://www.codechef.com/2f94a46b-22bb-4ad4-bbfa-be751f4418ba" 
+    alt="Watch Photo" 
+    width="320" 
+    height="200" 
+  />
+  <img 
+    src="blob:https://www.codechef.com/ccc8def4-b21a-4c52-b745-121bdc02299b" 
+    alt="Watch Photo" 
+    width="320" 
+    height="200" 
+  />
+  <br/>
+  <b>Watch Manufactured:</b> Mario Rossi, Via del Corso, 18, 00186 Roma (RM), ITALY
+</p>
+
+<p>
+  <b>Watch Materials:</b> Black Paper, Grey and White coloured Carboard, Tape, Velcro, Micro:bit, Yellow Cotton<br />
+  <b>Company Detail:</b> AMBULO, Headquter in 4827 Velocity Lane, Suite 210, San Francisco, CA 94107 <br />
+  <b>Founder(s):</b> Jooho Park & Abir Killwala, <b>CEO:</b> Jooho Park <b>CFO:</b> Abir Killwala  <br />
+  <b>Awards Won:</b> Best Watch of 2025, Winner of Fondation du Grand Prix d'Horlogerie de Genève 67th Edition<br/>
+  <b>
+</p>
+
+<!-- YouTube video embed -->
+<div class="video-wrapper">
+  <iframe
+    src="https://www.youtube.com/embed/eeozhGpGWtk"
+    title="Class Brexit Celebrations"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen
+  ></iframe>
+</div>
+
+<input type="file" accept="image/*" id="imageUpload">
+<img id="preview" width="300">
+
+<script>
+document.getElementById("imageUpload").onchange = function (event) {
+    const img = document.getElementById("preview");
+    img.src = URL.createObjectURL(event.target.files[0]);
+};
+</script>
+
+</body>
+</html>
+
+
+
